@@ -1,0 +1,125 @@
+@font-face {
+    font-family: "myfont";
+    src: url(font.ttf);
+}
+h1{
+    font-family: "myfont";
+    
+}
+@font-face {
+    font-family: "myfont1";
+    src: url(font2.otf);
+}
+h2{
+    font-family: "myfont1";
+    font-size: 40px;
+}
+/* Review Button */
+/* Floating Review Button */
+/* Background image */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url("img/br.png") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Glass effect for main box */
+.container {
+  background: rgba(0, 0, 0, 0.55); /* transparent dark */
+  backdrop-filter: blur(10px);      /* blur background */
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 900px;
+  width: 90%;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+/* Floating Review Button */
+
+.review-btn {
+  display: block;         /* makes it sit on its own line */
+  background: green;
+  right: 20px;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px black(0,0,0,0.4);
+  transition: background 0.3s ease;
+}
+.review-btn:hover {
+  background-color: green;
+}
+
+
+.review-btn:hover {
+  background-color: green;
+}
+
+/* Review Container (hidden by default) */
+.review-container {
+  display: none;
+  position: fixed;
+  bottom: 70px;   /* just above button */
+  right: 20px;
+  background: #222;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.3);
+  z-index: 999;
+}
+
+
+/* Stars */
+.stars {
+  margin: 10px 0;
+}
+
+.star {
+  font-size: 30px;
+  cursor: pointer;
+  color: gray;
+  transition: color 0.2s;
+}
+
+.star.selected {
+  color: gold;
+}
+
+/* Review Textarea */
+textarea {
+  width: 90%;
+  height: 80px;
+  margin: 10px 0;
+  border-radius: 5px;
+  padding: 5px;
+  border: none;
+}
+
+/* Reviews List */
+.reviews {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.review-item {
+  background: #333;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+
